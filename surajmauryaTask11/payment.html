@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thala7 sneaker store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <div class="payment-page-container">
+        <div class="payment-left">
+            <h2>Checkout</h2>
+            <div id="contact-details">
+                <h1>Contact Details </h1>
+                <label for="email">Email ID</label>
+                <br>
+                <input id="email" type="email" placeholder="abc@suraj.com">
+            </div>
+            <div id="paymentFull">
+                <h1>Payment</h1>
+                <div class="payment-box">
+                    <div class="pay-option">
+                        <div class="payviacard">
+                            <i class="fa-solid fa-credit-card"></i>
+                            <p>Card</p>
+                        </div>
+                        <div class="payvia">
+                            <i class="fa-brands fa-bitcoin"></i>
+                            <p>Crypto</p>
+                        </div>
+                        <div class="payvia">
+                            <i class="fa-solid fa-building-columns"></i>
+                            <p>Bank</p>
+                        </div>
+                        <div class="payvia">
+                            <i class="fa-solid fa-ellipsis-vertical"></i>
+                        </div>
+                    </div>
+
+                    <div id="CDnum">
+                        <label for="">Card Number</label>
+                        <br>
+                        <input type="number" placeholder="3782 822463 10005">
+                    </div>
+                    <div id="CDdtl">
+                        <div>
+                            <label for="">Expiry</label>
+                            <br><!-- <div class="freediv"></div> -->
+                            <input type="number" placeholder="MM/YY">
+                        </div>
+                        <div class="freediv"></div>
+                        <div>
+                            <label for="">CVC</label>
+                            <br>
+                            <input type="number" placeholder="...">
+                        </div>
+                    </div>
+                    <div id="CDdtl2">
+                        <div>
+                            <label for="">Country</label>
+                            <br>
+                            <input type="text" placeholder="India" required>
+                        </div>
+                        <div class="freediv"></div>
+                        <div>
+                            <label for="">ZIP</label>
+                            <br>
+                            <input type="number" placeholder="223345 " required>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- <div class="payment-right">
+            <h1>Order Summary</h1>
+            <div class="">
+
+            </div>
+
+        </div> -->
+        <div class="rightCartt">
+            <div class="right-cart">
+                <h1>Enter Coupan Code </h1>
+                <div class="coupan">
+                    <input type="text" placeholder="COUPAN CODE">
+                    <div class="freediv"></div>
+                    <button>Apply Coupan</button>
+                </div>
+                <div class="bill-structure">
+                    <div class="bill">
+                        <p>Sub Total</p>
+                        <p>Taxes (if applicable)</p>
+                        <p>Discount</p>
+                        <h2>Total</h2>
+                    </div>
+                    <div class="freediv"></div>
+                    <div class="amount">
+                        <p>₹4,700</p>
+                        <p>₹199</p>
+                        <p>₹0</p>
+                        <h1>₹4,999</h1>
+                    </div>
+                </div>
+            </div>
+            <button id="btn">Pay Now ₹4,999</button>
+            <div class="Upi">
+                <img class="Upi-icons" src="images/upi.svg" alt="">
+                <img class="Upi-icons" src="images/google-pay.svg" alt="gpay">
+                <img class="Upi-icons" src="images/razorpay.svg" alt="rozorpay logo">
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
